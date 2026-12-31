@@ -1,0 +1,3 @@
+iconcache: fix striped icons of old X11 programs
+
+based in marco PR 855
